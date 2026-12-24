@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Holiday Steam giveaway</title>
+<meta name="claude:search" content="A catalog page for the Darthmoor and Friends Holiday Steam Giveaway, which shows sample games until its sheet is connected. Visitors read the day's verse, search and filter the game list, open a tab for each day's drop, see what is claimed, watch a countdown to the next drop, and log in with Discord to claim a game. Snowy evergreen night scene above a wall of gift tags.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@700&family=Figtree:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f7f3,#0b2b2b);--ink:light-dark(#0d2f2f,#eaf3ec);--soft:light-dark(#47615e,#a9c4bb);--tag:light-dark(#fff,#123b3a);--line:light-dark(#bccfc7,#2f5a56);--red:#c9242b;--night:#0e3d3c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Grenze Gotisch",Georgia,serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:36px}p{margin:0}
+.in{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
+:focus-visible{outline:3px solid #f0b8a8;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{position:relative;background:var(--night);color:#f3f7f3;overflow:hidden;padding-block:clamp(32px,5vw,60px) clamp(190px,25vw,290px)}
+header>svg{position:absolute;inset:0;width:100%;height:100%}
+header .in{position:relative}
+h1{font-size:clamp(38px,6vw,52px);max-width:13em}
+.day{font-size:20px;font-weight:700;margin-top:12px}
+.who{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:18px}.who span{font-weight:700}#logout{background:none;border:1.5px solid #7fa89d}[hidden]{display:none!important}
+.verse{max-width:36em;margin-top:8px;font-size:17px}
+@media(max-width:700px){header{padding-bottom:310px}#stars{display:none}.bar select{flex:1 1 150px}}
+</style>
+<header>
+<svg viewBox="0 0 1200 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0c3337"/><stop offset="1" stop-color="#2c7a70"/></linearGradient>
+<linearGradient id="sn" x2="0" y2="1"><stop stop-color="#f7fbf7"/><stop offset="1" stop-color="#cfe2da"/></linearGradient>
+<g id="tree"><path d="M-7 0h14v26h-14z" fill="#4a2f28"/><path d="M0-170 38-100H22L58-48H36L74 4H-74L-36-48H-58L-22-100H-38Z" fill="#14514a"/><path d="M0-170 38-100H22L58-48H36L74 4H10Z" fill="#0d3f3b"/><path d="M0-170-38-100q18-10 30-2Q-2-140 0-170ZM-22-100-58-48q24-10 40 0ZM-36-48-74 4q30-14 52-2Z" fill="#eaf4ee"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h1200v640H0z"/>
+<g fill="#dcebe2" id="stars"></g>
+<circle cx="1010" cy="120" r="62" fill="#f5e6d2"/><path d="M1010 58a62 62 0 0 1 0 124 78 78 0 0 0 0-124Z" fill="#dcc3a9"/>
+<circle cx="1105" cy="205" r="24" fill="#e5a18d"/><path d="M1105 181a24 24 0 0 1 0 48 32 32 0 0 0 0-48Z" fill="#c67c6b"/>
+<path d="M0 470Q170 380 360 450T760 420T1200 440V640H0Z" fill="#5d9f92"/>
+<path d="M0 520Q240 430 520 500T1200 470V640H0Z" fill="#9cc7ba"/>
+<g><use href="#tree" transform="translate(90 540) scale(.75)"/><use href="#tree" transform="translate(205 530) scale(.5)"/><use href="#tree" transform="translate(1110 535) scale(.95)"/><use href="#tree" transform="translate(985 520) scale(.6)"/><use href="#tree" transform="translate(400 515) scale(.42)"/></g>
+<path d="M0 575Q300 515 620 555T1200 540V640H0Z" fill="url(#sn)"/>
+<g transform="translate(790 558)"><use href="#tree" transform="scale(1.35)"/><g fill="#e2433f"><circle cx="-42" cy="-28" r="7"/><circle cx="30" cy="-20" r="7"/><circle cx="-18" cy="-92" r="7"/><circle cx="20" cy="-128" r="6"/></g><g fill="#f4cf8b"><circle cx="0" cy="-58" r="7"/><circle cx="54" cy="-52" r="6"/><circle cx="4" cy="-165" r="6"/><circle cx="-64" cy="-6" r="6"/></g>
+<path d="M0-252 6-236 23-236 9-226 14-210 0-220-14-210-9-226-23-236-6-236Z" fill="#f4cf8b"/></g>
+<g transform="translate(655 540)"><path d="M0 0h62v50H0z" fill="#c9242b"/><path d="M42 0h20v50H42z" fill="#a0191f"/><path d="M25 0h11v50H25z" fill="#f3f7f3"/><path d="M-4-10h70V4H-4z" fill="#df3a3c"/><path d="M30-10q-26-26-26-8 4 10 26 8Zm0 0q26-26 26-8-4 10-26 8Z" fill="#f3f7f3"/></g>
+<g transform="translate(868 536)"><path d="M0 0h88v58H0z" fill="#f4cf8b"/><path d="M62 0h26v58H62z" fill="#d9ab5d"/><path d="M0 22h88v11H0z" fill="#c9242b"/><path d="M36 0h12v58H36z" fill="#c9242b"/></g>
+<g transform="translate(922 566)"><path d="M0 0h54v36H0z" fill="#1d6a62"/><path d="M38 0h16v36H38z" fill="#134e48"/><path d="M22 0h9v36h-9z" fill="#f4cf8b"/><path d="M26 0q-20-20-20-6 4 8 20 6Zm0 0q20-20 20-6-4 8-20 6Z" fill="#f4cf8b"/></g>
+<path d="M0 612Q340 578 700 604T1200 590V640H0Z" fill="#f7fbf7"/>
+</svg>
+<div class="in">
+<h1>Darthmoor and Friends Holiday Steam Giveaway</h1>
+<p class="day" id="dayname">Day 7 of Sithmas</p>
+<p class="verse" id="verse">On the seventh day of Sithmas, Darthmoor gave to me: seven Hutts a-smuggling, six Rancors a-snacking, five X-Wings, four calling Wookiees, three Star Destroyers, two Porgs in a pine tree, and a backlog I'll never complete!</p>
+<div class="who"><button id="login">Log in with Discord</button><span id="hello" hidden></span><button id="logout" hidden>Log out</button></div>
+</div>
+</header>
+<style>
+main{padding-block:36px 56px}
+.top{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;justify-content:space-between}
+.soft{color:var(--soft)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 24px}
+.bar input{flex:1 1 220px}
+.bar input,.bar select{font:inherit;height:46px;padding:0 14px;border:1.5px solid var(--line);border-radius:8px;background:var(--tag);color:var(--ink)}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px;padding:0;margin:0;list-style:none}
+#list li{display:flex;flex-direction:column;background:var(--tag);border-radius:26px 26px 8px 8px;overflow:hidden;box-shadow:0 2px 0 var(--line)}
+.cap{position:relative;background:var(--c);color:#fff;padding:36px 18px 14px;min-height:112px;display:flex;align-items:end;font-size:21px;font-weight:700;line-height:1.15}
+.cap::before{content:"";position:absolute;top:12px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--bg);box-shadow:0 0 0 4px #ffffff55}
+.info{padding:14px 18px 18px;display:flex;flex-direction:column;gap:4px;flex:1;font-size:15px}
+.act{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:auto;padding-top:10px}
+button{font:inherit;font-weight:700;min-height:44px;padding:0 16px;border:0;border-radius:8px;background:var(--red);color:#fff;cursor:pointer}
+button:hover{background:#a91b22}
+a{color:inherit;display:inline-flex;align-items:center;min-height:44px}
+.lock{font-weight:700;color:light-dark(#a3191f,#ffb3a6)}
+.gone .cap{background:light-dark(#66807b,#2b504d);text-decoration:line-through}
+.gone .info{color:var(--soft)}
+main>.next{display:flex;flex-wrap:wrap;gap:6px 28px;align-items:center;justify-content:space-between;background:var(--night);color:#f3f7f3;border-radius:12px;padding:16px 20px;margin-top:18px}
+.next div{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}.next span{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.2}
+.new{position:absolute;top:10px;right:12px;background:#fff;color:#a3191f;font-size:14px;padding:3px 10px;border-radius:20px}
+#tabs{display:flex;gap:6px;overflow-x:auto;margin-top:22px;border-bottom:3px solid var(--red);padding:4px 4px 0}
+#tabs button{flex:1 0 auto;background:var(--tag);color:var(--ink);border:1.5px solid var(--line);border-bottom:0;border-radius:10px 10px 0 0;min-height:60px;padding:6px 14px;line-height:1.25}
+#tabs button small{display:block;font-size:13px;font-weight:400}
+#tabs button[aria-selected=true]{background:var(--red);border-color:var(--red);color:#fff}
+#line{font-size:20px;font-weight:700;margin-top:18px}
+#soon{background:var(--night);color:#f3f7f3;border-radius:12px;padding:44px 24px;text-align:center}#soon b{font-size:26px}
+#notice{background:var(--red);color:#fff;padding:12px 18px;border-radius:8px;margin-bottom:24px}
+#mine{margin-bottom:40px}#claims{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
+#claims li{background:var(--tag);border:1px solid var(--line);border-radius:12px;padding:14px 18px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+#claims code{font-size:17px;font-weight:700;overflow-wrap:anywhere;user-select:all}
+.plain{background:none;color:inherit;border:1.5px solid var(--line)}.plain:hover{background:none}
+button:disabled{opacity:.6;cursor:default}
+.hold .cap{background:light-dark(#8a5a14,#6d4a16)}
+dialog{border:0;border-radius:14px;padding:26px;width:min(460px,calc(100% - 32px));background:var(--tag);color:var(--ink)}dialog::backdrop{background:#0b2b2bcc}
+dialog form{display:grid;gap:14px}dialog label{font-weight:600}dialog input[type=text]{display:block;width:100%;font:inherit;height:46px;padding:0 12px;margin-top:4px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+dialog .tick{display:flex;gap:10px;align-items:center;min-height:44px;font-weight:400}.tick input{width:22px;height:22px;flex:none}
+#cerr{color:light-dark(#a3191f,#ffb3a6);font-weight:700}
+#none{padding:32px 0}
+#msg{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);background:#0d2f2f;color:#fff;border:1px solid #7fa89d;padding:12px 18px;border-radius:8px}
+#msg:empty{display:none}
+</style>
+<main class="in">
+<p id="notice" role="status" hidden></p>
+<section id="mine" hidden><h2>My claims</h2><ul id="claims"></ul></section>
+<div class="top"><h2>Pick your game</h2><p id="count" aria-live="polite"></p></div>
+<p class="soft" id="sample">Sample games. The real list shows once the giveaway sheet is connected.</p>
+<div class="next" id="next"><div><b id="nextday"></b><span id="left"></span></div><p id="nextinfo"></p></div>
+<div id="tabs" role="tablist" aria-label="Giveaway days"></div>
+<p id="line"></p>
+<div class="bar">
+<input id="q" type="search" placeholder="Search every day by title or genre" aria-label="Search games">
+<select id="show" aria-label="Which games to show"><option value="all">All games</option><option value="open">Still available</option><option value="gone">Pending or claimed</option></select>
+<select id="region" aria-label="Region"><option value="">Any region note</option><option value="ok">No known region lock</option></select>
+</div>
+<div id="panel" role="tabpanel"><ul id="list"></ul>
+<p id="none" hidden>No games match. Try a different search or show all games.</p>
+<div id="soon" hidden><b id="soonday"></b><p id="sooninfo"></p></div></div>
+</main>
+<style>
+.how{background:var(--red);color:#fff;padding-block:44px}
+.how ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:22px 32px;margin:20px 0 0;padding:0;list-style:none}
+.how b{display:block;font-size:19px;line-height:1.3;margin-bottom:4px}
+footer{background:var(--night);color:#f3f7f3;padding-block:44px 52px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px 56px}
+footer p{margin-top:12px;max-width:60ch}
+</style>
+<section class="how"><div class="in"><h2>How to claim</h2>
+<ol>
+<li><b>Log in with Discord</b>You need to be in one of our two servers.</li>
+<li><b>Claim a game</b>It's held for you as pending while Darthmoor checks the claim.</li>
+<li><b>Get your code</b>Once approved, it shows under My claims on this page. If it doesn't work, report it there.</li>
+<li><b>One a day</b>One claim per Darkness date, counted across both servers.</li>
+</ol></div></section>
+<footer><div class="in two">
+<section><h2>Want to give back?</h2><p>Steam keys and Humble Bundle games are welcome. DM Darthmoor to donate, and say whether you'd like a shoutout or to stay anonymous.</p><p>Rather give money? Please put it toward the Empire's server costs instead.</p></section>
+<section><h2>Thank you, donors</h2><p>Shoutouts go here for everyone who wants one.</p></section>
+</div></footer>
+<div id="msg" role="status"></div>
+<dialog id="ask" aria-labelledby="ctitle"><form id="cform"><h2 id="ctitle"></h2><p id="cregion" class="lock"></p>
+<label>Your country<input id="country" type="text" maxlength="56" required autocomplete="country-name"></label>
+<label class="tick"><input id="anon" type="checkbox">Show me as Anonymous on the page</label>
+<p class="soft">Darthmoor sees your Discord name, account ID, servers and country to check the claim. Winners' Discord names show on this page unless you tick the box.</p>
+<p id="cerr" role="alert" hidden></p>
+<div class="act"><button id="csend">Claim this game</button><button type="button" class="plain" id="cno">Cancel</button></div></form></dialog>
+<script>
+/* The only line to change. It is public, so never put the Discord secret or any keys in this file. */
+const API = "https://script.google.com/macros/s/AKfycbwxNCC3nkfjvc3nHDkFe2RkffMUjXShcK_1DwiE2y6LRNwt6T0ZanOB3NjWnGVCiKKU/exec";
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const keep={get:k=>{try{return localStorage.getItem(k)}catch{return null}},set:(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{}}};
+const brief={get:k=>{try{return sessionStorage.getItem(k)}catch{return null}},set:(k,v)=>{try{v==null?sessionStorage.removeItem(k):sessionStorage.setItem(k,v)}catch{}}};
+const sample=()=>{
+  const at=new Date();at.setUTCHours(24,0,0,0);
+  const g=(title,genre,day,status,winner,region)=>({id:title,title,genre,day,status:status||'Available',winner:winner||'',region:region||''}),L='May be region locked';
+  return{open:true,today:7,verse:$('verse').textContent,next:{day:8,at:at.toISOString(),count:3},
+  days:["A backlog I'll never complete","Two Porgs in a pine tree","Three Star Destroyers","Four calling Wookiees","Five X-Wings","Six Rancors a-snacking","Seven Hutts a-smuggling"].map((line,i)=>({day:i+1,line})),
+  games:[g("Stardew Valley","Farming sim",1),g("Outer Wilds","Exploration",1,"Claimed","SampleWinner"),g("Hollow Knight","Metroidvania",2,"","",L),g("FTL: Faster Than Light","Space strategy",3),g("Terraria","Sandbox",4,"Claimed","Anonymous"),g("Darkest Dungeon","Dungeon crawler",4,"","",L),g("Hades","Action roguelike",5),g("Celeste","Platformer",5,"Claimed","SampleWinner"),g("Slay the Spire","Deckbuilder",6),g("Disco Elysium","RPG",6,"Pending"),g("Subnautica","Survival",7),g("Dead Cells","Action roguelike",7,"Pending"),g("Cities: Skylines","City builder",7,"","",L),g("Into the Breach","Tactics",7)]};
+};
+const cols=["#1d6a62","#8c2f45","#7a4a86","#2f5f86","#3f6b2c"];
+let S=null,claims=[],token=API?keep.get('gw-token'):null,name=keep.get('gw-name')||'',picked=null,last=location.hash,lastJson='',timer,chosen=null;
+let h='';for(let i=0;i<26;i++)h+=`<circle cx="${720+i*271%480}" cy="${i*97%370}" r="${1+i%3*.6}"/>`;
+$('stars').innerHTML=h;
+
+const say=m=>{$('msg').textContent=m;clearTimeout(timer);timer=setTimeout(()=>$('msg').textContent='',6000)};
+const notice=m=>{$('notice').textContent=m||'';$('notice').hidden=!m};
+const fromHash=()=>{const h=location.hash.slice(1);return h=='all-days'?'all':/^day-\d+$/.test(h)?+h.slice(4):null};
+const list=()=>['all',...S.days.map(d=>d.day),...(S.next&&!S.days.some(d=>d.day==S.next.day)?[S.next.day]:[])];
+const day=()=>list().includes(picked)?picked:S.today||'all';
+const when=()=>new Date(S.next.at).toLocaleString([],{weekday:'long',hour:'numeric',minute:'2-digit'});
+const plural=n=>n+(n==1?' game':' games');
+
+const draw=()=>{
+  if(!S)return;
+  const D=day(),soon=!!S.next&&D==S.next.day&&!S.days.some(d=>d.day==D),info=S.days.find(d=>d.day==D);
+  $('dayname').textContent=S.today?`Day ${S.today} of Sithmas`:'Starting soon';$('verse').textContent=S.verse;
+  $('next').hidden=!S.next;
+  if(S.next){$('nextday').textContent=`Day ${S.next.day} drops in`;$('nextinfo').textContent=`${plural(S.next.count)} on ${when()}, your time. Unclaimed games stay up.`;
+    $('soonday').textContent=`Day ${S.next.day} is still wrapped`;$('sooninfo').textContent=`${plural(S.next.count)} will drop here on ${when()}, your time. The titles stay secret until then.`}
+  $('tabs').innerHTML=list().map(d=>{const n=S.games.filter(g=>(d=='all'||g.day==d)&&g.status=='Available').length,up=S.next&&d==S.next.day&&!S.days.some(x=>x.day==d);
+    return `<button role="tab" id="tab-${d}" data-d="${d}" aria-controls="panel" aria-selected="${d==D}" tabindex="${d==D?0:-1}">${d=='all'?'All days':'Day '+d}<small>${up?'Coming up':n?n+' left':'None left'}</small></button>`}).join('');
+  const b=$('tab-'+D);$('panel').setAttribute('aria-labelledby',b.id);
+  $('tabs').scrollLeft=b.offsetLeft-$('tabs').offsetLeft-($('tabs').clientWidth-b.offsetWidth)/2;
+  $('line').textContent=D=='all'?'Every game so far':soon?'Next drop':(info?.line||'Day '+D)+(D==S.today?', new today':'');
+  $('soon').hidden=!soon;
+  const q=$('q').value.trim().toLowerCase(),s=$('show').value,r=$('region').value;
+  const hit=S.games.map((g,i)=>({...g,i})).filter(g=>(g.title+' '+g.genre).toLowerCase().includes(q)&&(s=='all'||(s=='open')==(g.status=='Available'))&&!(r&&g.region)&&(D=='all'||g.day==D))
+    .sort((a,b)=>(a.status!='Available')-(b.status!='Available')||b.day-a.day);
+  $('list').innerHTML=hit.map(g=>{const free=g.status=='Available',t=esc(g.title);
+    const act=free?`<button data-g="${esc(g.id)}" aria-label="Claim ${t}"${S.open?'':' disabled'}>${S.open?'Claim':'Paused'}</button>`:`<b>${g.status=='Pending'?'Pending verification':g.status=='Claimed'?'Claimed by '+esc(g.winner):'Unavailable'}</b>`;
+    return `<li class="${g.status=='Pending'?'hold':free?'':'gone'}" style="--c:${cols[g.i%5]}"><div class="cap">${D=='all'?`<span class="new">${g.day==S.today?'New today':'Day '+g.day}</span>`:''}${t}</div><div class="info"><span>${esc(g.genre)}</span><span class="${g.region&&free?'lock':''}">${esc(g.region||'No known region lock')}</span><div class="act">${act}<a href="https://store.steampowered.com/search/?term=${encodeURIComponent(g.title)}" target="_blank" rel="noopener" aria-label="${t} on Steam">View on Steam</a></div></div></li>`}).join('');
+  $('none').hidden=soon||!!hit.length;$('none').textContent=S.games.length?'No games match. Try a different search or show all games.':'The games are still being wrapped. Check back soon!';
+  $('count').textContent=`${S.games.filter(g=>g.status=='Available').length} of ${S.games.length} still available`;
+};
+const me=()=>{
+  $('login').hidden=!!token;$('logout').hidden=$('hello').hidden=!token;$('hello').textContent=`Logged in as ${name}`;
+  $('mine').hidden=!token||!claims.length;
+  $('claims').innerHTML=claims.map(c=>{const k=c.key||'',link=/^https:\/\/\S+$/.test(k);
+    const st={Pending:'Waiting for Darthmoor to check it',Declined:'Not approved. You can claim something else.',Broken:"Reported. Darthmoor will take a look.",Replaced:'Code was broken. You can pick another game.'}[c.status];
+    return `<li><span><b>${esc(c.title)}</b><br>${c.status=='Sent'?(link?`<a href="${esc(k)}" target="_blank" rel="noopener">Open your gift link</a>`:`<code>${esc(k)}</code>`):esc(st||c.status)}</span>${c.status=='Sent'?`<span class="act"><button data-copy="${esc(k)}">Copy</button><button class="plain" data-bad="${esc(c.id)}">It didn't work</button></span>`:''}</li>`}).join('');
+};
+const signOut=()=>{token=null;claims=[];keep.set('gw-token');keep.set('gw-name');me()};
+const post=async o=>{
+  const r=await fetch(API,{method:'POST',body:JSON.stringify({...o,token})}).then(r=>r.json()).catch(()=>({error:"Couldn't reach the giveaway. Please try again."}));
+  if(r.out)signOut();
+  return r;
+};
+const load=async()=>{
+  if(!API){S=sample();draw();return}
+  try{const t=await(await fetch(API)).text(),o=JSON.parse(t);if(o.error)throw 0;if(t!=lastJson){lastJson=t;S=o;draw()}notice(S.open?'':'Claims are paused right now. You can still look around.')}
+  catch{notice("The game list isn't loading. Try refreshing in a minute.")}
+};
+const loadMine=async()=>{if(!token||!API)return;const r=await post({do:'mine'});if(r.claims){claims=r.claims;name=r.name}me()};
+
+const site=()=>S.site||location.origin+location.pathname;
+const login=()=>{
+  if(!API)return say('Login turns on once the giveaway sheet is connected.');
+  if(!S?.clientId)return say("Login isn't ready yet. Please try again in a minute.");
+  const state=[...crypto.getRandomValues(new Uint8Array(16))].map(x=>x.toString(16).padStart(2,'0')).join('');
+  brief.set('gw-state',state);brief.set('gw-hash',location.hash);
+  location.href='https://discord.com/oauth2/authorize?'+new URLSearchParams({client_id:S.clientId,response_type:'code',redirect_uri:site(),scope:'identify guilds',state});
+};
+const back=async()=>{
+  const p=new URLSearchParams(location.search);if(!p.has('state')||!API)return;
+  const ok=p.get('state')===brief.get('gw-state'),code=p.get('code');
+  history.replaceState(null,'',location.pathname+(brief.get('gw-hash')||''));last=location.hash;brief.set('gw-state');
+  if(!ok||!code)return say('Login was cancelled.');
+  say('Logging you in...');
+  const r=await post({do:'login',code});
+  if(r.error)return say(r.error);
+  token=r.token;name=r.name;keep.set('gw-token',token);keep.set('gw-name',name);say(`Welcome, ${name}!`);
+};
+
+const go=(d,focus)=>{picked=d;$('q').value='';brief.set('gw2-q');draw();last='#'+(d=='all'?'all-days':'day-'+d);location.hash=last;if(focus)$('tab-'+d).focus()};
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b)go(b.dataset.d=='all'?'all':+b.dataset.d,true)};
+$('tabs').onkeydown=e=>{const l=list(),i=l.indexOf(day()),n=l.length,k={ArrowRight:(i+1)%n,ArrowLeft:(i+n-1)%n,Home:0,End:n-1}[e.key];if(k!=null){e.preventDefault();go(l[k],true)}};
+addEventListener('hashchange',()=>{if(location.hash==last)return;last=location.hash;picked=fromHash();draw()});
+$('q').addEventListener('input',()=>{if($('q').value.trim())picked='all'});
+for(const i of['q','show','region']){const v=brief.get('gw2-'+i);if(v){$(i).value=v;if($(i).selectedIndex<0)$(i).selectedIndex=0}$(i).addEventListener('input',()=>{brief.set('gw2-'+i,$(i).value);draw()})}
+$('login').onclick=login;$('logout').onclick=()=>{signOut();say('Logged out.')};
+$('list').onclick=e=>{
+  const b=e.target.closest('button[data-g]');if(!b)return;
+  if(!API)return say('Claims turn on once the giveaway sheet is connected.');
+  if(!token)return login();
+  chosen=S.games.find(g=>g.id==b.dataset.g);
+  $('ctitle').textContent=`Claim ${chosen.title}?`;$('cregion').textContent=chosen.region;$('cregion').hidden=!chosen.region;$('cerr').hidden=true;
+  $('country').value=keep.get('gw-country')||'';$('ask').showModal();
+};
+$('cno').onclick=()=>$('ask').close();
+$('cform').onsubmit=async e=>{
+  e.preventDefault();const country=$('country').value.trim();if(!country)return;
+  keep.set('gw-country',country);$('csend').disabled=true;$('csend').textContent='Claiming...';
+  const r=await post({do:'claim',game:chosen.id,country,anon:$('anon').checked});
+  $('csend').disabled=false;$('csend').textContent='Claim this game';
+  if(r.error){$('cerr').textContent=r.error;$('cerr').hidden=false;load();return}
+  $('ask').close();claims=r.claims;me();load();say(`${chosen.title} is on hold for you. Your code shows here once it's approved.`);
+};
+$('claims').onclick=async e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.copy!=null){try{await navigator.clipboard.writeText(b.dataset.copy);say('Code copied.')}catch{say("Couldn't copy. Select the code and copy it by hand.")}return}
+  b.disabled=true;const r=await post({do:'report',claim:b.dataset.bad});if(r.error){b.disabled=false;return say(r.error)}
+  claims=r.claims;me();load();say('Thanks. Darthmoor will take a look.');
+};
+let due=0;
+setInterval(()=>{if(!S?.next)return;const s=Math.max(0,Math.floor((new Date(S.next.at)-Date.now())/1000)),d=Math.floor(s/86400);
+  $('left').textContent=(d?d+'d ':'')+`${Math.floor(s/3600)%24}h ${String(Math.floor(s/60)%60).padStart(2,'0')}m ${String(s%60).padStart(2,'0')}s`;
+  if(!s&&Date.now()>due){due=Date.now()+15000;load()}},1000);
+setInterval(()=>{if(API&&!document.hidden){load();loadMine()}},60000);
+picked=fromHash();if($('q').value.trim())picked='all';
+$('sample').hidden=!!API;me();
+if(API)$('count').textContent='Loading games...';
+load();back().then(loadMine);
+}
+</script>
+</body>
+</html>
