@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Holiday Steam giveaway</title>
+<meta name="claude:search" content="A catalog page for the Darthmoor and Friends Holiday Steam Giveaway, currently filled with sample games. Visitors read the day's verse, search and filter the game list, open a tab for each day's drop, see what is claimed, watch a countdown to the next drop, and copy a title to claim it in Discord. Snowy evergreen night scene above a wall of gift tags.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@700&family=Figtree:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f7f3,#0b2b2b);--ink:light-dark(#0d2f2f,#eaf3ec);--soft:light-dark(#47615e,#a9c4bb);--tag:light-dark(#fff,#123b3a);--line:light-dark(#bccfc7,#2f5a56);--red:#c9242b;--night:#0e3d3c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Grenze Gotisch",Georgia,serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:36px}p{margin:0}
+.in{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
+:focus-visible{outline:3px solid #f0b8a8;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{position:relative;background:var(--night);color:#f3f7f3;overflow:hidden;padding-block:clamp(32px,5vw,60px) clamp(190px,25vw,290px)}
+header>svg{position:absolute;inset:0;width:100%;height:100%}
+header .in{position:relative}
+h1{font-size:clamp(38px,6vw,52px);max-width:13em}
+.day{font-size:20px;font-weight:700;margin-top:12px}
+.verse{max-width:36em;margin-top:8px;font-size:17px}
+@media(max-width:700px){header{padding-bottom:310px}#stars{display:none}.bar select{flex:1 1 150px}}
+</style>
+<header>
+<svg viewBox="0 0 1200 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0c3337"/><stop offset="1" stop-color="#2c7a70"/></linearGradient>
+<linearGradient id="sn" x2="0" y2="1"><stop stop-color="#f7fbf7"/><stop offset="1" stop-color="#cfe2da"/></linearGradient>
+<g id="tree"><path d="M-7 0h14v26h-14z" fill="#4a2f28"/><path d="M0-170 38-100H22L58-48H36L74 4H-74L-36-48H-58L-22-100H-38Z" fill="#14514a"/><path d="M0-170 38-100H22L58-48H36L74 4H10Z" fill="#0d3f3b"/><path d="M0-170-38-100q18-10 30-2Q-2-140 0-170ZM-22-100-58-48q24-10 40 0ZM-36-48-74 4q30-14 52-2Z" fill="#eaf4ee"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h1200v640H0z"/>
+<g fill="#dcebe2" id="stars"></g>
+<circle cx="1010" cy="120" r="62" fill="#f5e6d2"/><path d="M1010 58a62 62 0 0 1 0 124 78 78 0 0 0 0-124Z" fill="#dcc3a9"/>
+<circle cx="1105" cy="205" r="24" fill="#e5a18d"/><path d="M1105 181a24 24 0 0 1 0 48 32 32 0 0 0 0-48Z" fill="#c67c6b"/>
+<path d="M0 470Q170 380 360 450T760 420T1200 440V640H0Z" fill="#5d9f92"/>
+<path d="M0 520Q240 430 520 500T1200 470V640H0Z" fill="#9cc7ba"/>
+<g><use href="#tree" transform="translate(90 540) scale(.75)"/><use href="#tree" transform="translate(205 530) scale(.5)"/><use href="#tree" transform="translate(1110 535) scale(.95)"/><use href="#tree" transform="translate(985 520) scale(.6)"/><use href="#tree" transform="translate(400 515) scale(.42)"/></g>
+<path d="M0 575Q300 515 620 555T1200 540V640H0Z" fill="url(#sn)"/>
+<g transform="translate(790 558)"><use href="#tree" transform="scale(1.35)"/><g fill="#e2433f"><circle cx="-42" cy="-28" r="7"/><circle cx="30" cy="-20" r="7"/><circle cx="-18" cy="-92" r="7"/><circle cx="20" cy="-128" r="6"/></g><g fill="#f4cf8b"><circle cx="0" cy="-58" r="7"/><circle cx="54" cy="-52" r="6"/><circle cx="4" cy="-165" r="6"/><circle cx="-64" cy="-6" r="6"/></g>
+<path d="M0-252 6-236 23-236 9-226 14-210 0-220-14-210-9-226-23-236-6-236Z" fill="#f4cf8b"/></g>
+<g transform="translate(655 540)"><path d="M0 0h62v50H0z" fill="#c9242b"/><path d="M42 0h20v50H42z" fill="#a0191f"/><path d="M25 0h11v50H25z" fill="#f3f7f3"/><path d="M-4-10h70V4H-4z" fill="#df3a3c"/><path d="M30-10q-26-26-26-8 4 10 26 8Zm0 0q26-26 26-8-4 10-26 8Z" fill="#f3f7f3"/></g>
+<g transform="translate(868 536)"><path d="M0 0h88v58H0z" fill="#f4cf8b"/><path d="M62 0h26v58H62z" fill="#d9ab5d"/><path d="M0 22h88v11H0z" fill="#c9242b"/><path d="M36 0h12v58H36z" fill="#c9242b"/></g>
+<g transform="translate(922 566)"><path d="M0 0h54v36H0z" fill="#1d6a62"/><path d="M38 0h16v36H38z" fill="#134e48"/><path d="M22 0h9v36h-9z" fill="#f4cf8b"/><path d="M26 0q-20-20-20-6 4 8 20 6Zm0 0q20-20 20-6-4 8-20 6Z" fill="#f4cf8b"/></g>
+<path d="M0 612Q340 578 700 604T1200 590V640H0Z" fill="#f7fbf7"/>
+</svg>
+<div class="in">
+<h1>Darthmoor and Friends Holiday Steam Giveaway</h1>
+<p class="day">Day 7 of Sithmas</p>
+<p class="verse">On the seventh day of Sithmas, Darthmoor gave to me: seven Hutts a-smuggling, six Rancors a-snacking, five X-Wings, four calling Wookiees, three Star Destroyers, two Porgs in a pine tree, and a backlog I'll never complete!</p>
+</div>
+</header>
+<style>
+main{padding-block:36px 56px}
+.top{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;justify-content:space-between}
+.soft{color:var(--soft)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 24px}
+.bar input{flex:1 1 220px}
+.bar input,.bar select{font:inherit;height:46px;padding:0 14px;border:1.5px solid var(--line);border-radius:8px;background:var(--tag);color:var(--ink)}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px;padding:0;margin:0;list-style:none}
+#list li{display:flex;flex-direction:column;background:var(--tag);border-radius:26px 26px 8px 8px;overflow:hidden;box-shadow:0 2px 0 var(--line)}
+.cap{position:relative;background:var(--c);color:#fff;padding:36px 18px 14px;min-height:112px;display:flex;align-items:end;font-size:21px;font-weight:700;line-height:1.15}
+.cap::before{content:"";position:absolute;top:12px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--bg);box-shadow:0 0 0 4px #ffffff55}
+.info{padding:14px 18px 18px;display:flex;flex-direction:column;gap:4px;flex:1;font-size:15px}
+.act{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:auto;padding-top:10px}
+button{font:inherit;font-weight:700;min-height:44px;padding:0 16px;border:0;border-radius:8px;background:var(--red);color:#fff;cursor:pointer}
+button:hover{background:#a91b22}
+a{color:inherit;display:inline-flex;align-items:center;min-height:44px}
+.lock{font-weight:700;color:light-dark(#a3191f,#ffb3a6)}
+.gone .cap{background:light-dark(#66807b,#2b504d);text-decoration:line-through}
+.gone .info{color:var(--soft)}
+main>.next{display:flex;flex-wrap:wrap;gap:6px 28px;align-items:center;justify-content:space-between;background:var(--night);color:#f3f7f3;border-radius:12px;padding:16px 20px;margin-top:18px}
+.next div{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}.next span{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.2}
+.new{position:absolute;top:10px;right:12px;background:#fff;color:#a3191f;font-size:14px;padding:3px 10px;border-radius:20px}
+#tabs{display:flex;gap:6px;overflow-x:auto;margin-top:22px;border-bottom:3px solid var(--red);padding:4px 4px 0}
+#tabs button{flex:1 0 auto;background:var(--tag);color:var(--ink);border:1.5px solid var(--line);border-bottom:0;border-radius:10px 10px 0 0;min-height:60px;padding:6px 14px;line-height:1.25}
+#tabs button small{display:block;font-size:13px;font-weight:400}
+#tabs button[aria-selected=true]{background:var(--red);border-color:var(--red);color:#fff}
+#line{font-size:20px;font-weight:700;margin-top:18px}
+#soon{background:var(--night);color:#f3f7f3;border-radius:12px;padding:44px 24px;text-align:center}#soon b{font-size:26px}
+#none{padding:32px 0}
+#msg{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);background:#0d2f2f;color:#fff;border:1px solid #7fa89d;padding:12px 18px;border-radius:8px}
+#msg:empty{display:none}
+</style>
+<main class="in">
+<div class="top"><h2>Pick your game</h2><p id="count" aria-live="polite"></p></div>
+<p class="soft">Mockup: the games, statuses, region notes and drop times are samples.</p>
+<div class="next"><div><b>Day 8 drops in</b><span id="left"></span></div><p>3 new games at 7:00 PM your time. Unclaimed games stay up.</p></div>
+<div id="tabs" role="tablist" aria-label="Giveaway days"></div>
+<p id="line"></p>
+<div class="bar">
+<input id="q" type="search" placeholder="Search every day by title or genre" aria-label="Search games">
+<select id="show" aria-label="Which games to show"><option value="all">All games</option><option value="open">Still available</option><option value="gone">Claimed</option></select>
+<select id="region" aria-label="Region"><option value="">Any region note</option><option value="ok">No known region lock</option></select>
+</div>
+<div id="panel" role="tabpanel"><ul id="list"></ul>
+<p id="none" hidden>No games match. Try a different search or show all games.</p>
+<div id="soon" hidden><b>Day 8 is still wrapped</b><p>Three games drop here at 7:00 PM your time. The titles stay secret until then.</p></div></div>
+</main>
+<style>
+.how{background:var(--red);color:#fff;padding-block:44px}
+.how ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:22px 32px;margin:20px 0 0;padding:0;list-style:none}
+.how b{display:block;font-size:19px;line-height:1.3;margin-bottom:4px}
+footer{background:var(--night);color:#f3f7f3;padding-block:44px 52px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px 56px}
+footer p{margin-top:12px;max-width:60ch}
+</style>
+<section class="how"><div class="in"><h2>How to claim</h2>
+<ol>
+<li><b>Copy the title</b>Find something you want and copy its name.</li>
+<li><b>Post it in chat</b>First to claim in Discord wins. This page can run a little behind chat.</li>
+<li><b>One a day</b>One claim per Darkness date, counted across both servers.</li>
+<li><b>Check your region</b>DM Darthmoor your country. If the key is locked there, you can pick another game.</li>
+</ol></div></section>
+<footer><div class="in two">
+<section><h2>Want to give back?</h2><p>Steam keys and Humble Bundle games are welcome. DM Darthmoor to donate, and say whether you'd like a shoutout or to stay anonymous.</p><p>Rather give money? Please put it toward the Empire's server costs instead.</p></section>
+<section><h2>Thank you, donors</h2><p>Shoutouts go here for everyone who wants one.</p></section>
+</div></footer>
+<div id="msg" role="status"></div>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+// title, genre, region locked?, day claimed (0 = available), drop day
+const games=[
+["Hades","Action roguelike",0,0,5],["Stardew Valley","Farming sim",0,0,1],["Hollow Knight","Metroidvania",1,0,2],
+["Slay the Spire","Deckbuilder",0,0,6],["Celeste","Platformer",0,6,5],["Subnautica","Survival",0,0,7],
+["Darkest Dungeon","Dungeon crawler",1,0,4],["Terraria","Sandbox",0,5,4],["FTL: Faster Than Light","Space strategy",0,0,3],
+["Disco Elysium","RPG",0,7,6],["Dead Cells","Action roguelike",0,0,7],["Cities: Skylines","City builder",1,0,7],
+["Into the Breach","Tactics",0,0,7],["Outer Wilds","Exploration",0,3,1]];
+const today=7,gifts=["","A backlog I'll never complete","Two Porgs in a pine tree","Three Star Destroyers","Four calling Wookiees","Five X-Wings","Six Rancors a-snacking","Seven Hutts a-smuggling"];
+const days=['all',1,2,3,4,5,6,7,8];
+const fromHash=()=>{const h=location.hash.slice(1);return h=='all-days'?'all':/^day-[1-8]$/.test(h)?+h.slice(4):today};
+let day=fromHash(),last=location.hash;
+const cols=["#1d6a62","#8c2f45","#9a4f1e","#2f5f86","#5b4a86"];
+let h='';for(let i=0;i<26;i++)h+=`<circle cx="${720+i*271%480}" cy="${i*97%370}" r="${1+i%3*.6}"/>`;
+$('stars').innerHTML=h;
+const tabs=()=>{
+  $('tabs').innerHTML=days.map(d=>{const n=games.filter(g=>(d=='all'||g[4]==d)&&!g[3]).length;
+    return `<button role="tab" id="tab-${d}" data-d="${d}" aria-controls="panel" aria-selected="${d==day}" tabindex="${d==day?0:-1}">${d=='all'?'All days':'Day '+d}<small>${d>today?'7:00 PM':n?n+' left':'All claimed'}</small></button>`}).join('');
+  const b=$('tab-'+day);$('panel').setAttribute('aria-labelledby',b.id);
+  $('tabs').scrollLeft=b.offsetLeft-$('tabs').offsetLeft-($('tabs').clientWidth-b.offsetWidth)/2;
+};
+const go=(d,focus)=>{day=d;$('q').value='';try{sessionStorage.removeItem('gw2-q')}catch{}draw();last='#'+(d=='all'?'all-days':'day-'+d);location.hash=last;if(focus)$('tab-'+d).focus()};
+const draw=()=>{
+  tabs();
+  const soon=day>today;
+  $('line').textContent=day=='all'?'Every game so far':soon?'Next drop':gifts[day]+(day==today?', new today':'');
+  $('soon').hidden=!soon;
+  const q=$('q').value.trim().toLowerCase(),s=$('show').value,r=$('region').value;
+  const hit=games.map((g,i)=>[...g,i]).filter(([t,g,l,d,,i])=>(t+' '+g).toLowerCase().includes(q)&&(s=='all'||(s=='gone')==!!d)&&(day=='all'||games[i][4]==day)&&!(r&&l)).sort((a,b)=>!!a[3]-!!b[3]||b[4]-a[4]);
+  $('list').innerHTML=hit.map(([t,g,l,d,on,i])=>`<li class="${d?'gone':''}" style="--c:${cols[i%5]}"><div class="cap">${day=='all'?`<span class="new">${on==today?'New today':'Day '+on}</span>`:''}${esc(t)}</div><div class="info"><span>${esc(g)}</span><span class="${l&&!d?'lock':''}">${l?'May be region locked, ask first':'No known region lock'}</span><div class="act">${d?`<b>Claimed on day ${d}</b>`:`<button data-t="${esc(t)}" aria-label="Copy ${esc(t)}">Copy title</button>`}<a href="https://store.steampowered.com/search/?term=${encodeURIComponent(t)}" target="_blank" rel="noopener" aria-label="${esc(t)} on Steam">View on Steam</a></div></div></li>`).join('');
+  $('none').hidden=soon||!!hit.length;
+  $('count').textContent=`${games.filter(g=>!g[3]).length} of ${games.length} still available`;
+};
+const tick=()=>{const n=new Date(),e=new Date(n);e.setHours(19,0,0,0);if(e<=n)e.setDate(e.getDate()+1);const s=Math.floor((e-n)/1000);$('left').textContent=`${Math.floor(s/3600)}h ${String(Math.floor(s/60)%60).padStart(2,'0')}m ${String(s%60).padStart(2,'0')}s`};
+tick();setInterval(tick,1000);
+let timer;
+$('list').addEventListener('click',async e=>{
+  const b=e.target.closest('button');if(!b)return;
+  let m;try{await navigator.clipboard.writeText(b.dataset.t);m=`Copied "${b.dataset.t}". Now post it in Discord to claim it.`}
+  catch{m=`Couldn't copy. Type "${b.dataset.t}" in Discord to claim it.`}
+  $('msg').textContent=m;clearTimeout(timer);timer=setTimeout(()=>$('msg').textContent='',5000);
+});
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b)go(b.dataset.d=='all'?'all':+b.dataset.d,true)};
+$('tabs').onkeydown=e=>{const i=days.indexOf(day),n=days.length,k={ArrowRight:(i+1)%n,ArrowLeft:(i+n-1)%n,Home:0,End:n-1}[e.key];if(k!=null){e.preventDefault();go(days[k],true)}};
+addEventListener('hashchange',()=>{if(location.hash==last)return;last=location.hash;const d=fromHash();if(d!=day){day=d;draw()}});
+$('q').addEventListener('input',()=>{if($('q').value.trim())day='all'});
+for(const i of['q','show','region']){
+  try{const v=sessionStorage.getItem('gw2-'+i);if(v)$(i).value=v}catch{}
+  $(i).addEventListener('input',()=>{try{sessionStorage.setItem('gw2-'+i,$(i).value)}catch{}draw()});
+}
+if($('q').value.trim())day='all';
+draw();
+}
+</script>
+</body>
+</html>
