@@ -131,7 +131,7 @@ footer p{margin-top:12px;max-width:60ch}
 <li><b>Log in with Discord</b>You need to be in one of our two servers.</li>
 <li><b>Claim a game</b>It's held for you as pending while Darthmoor checks the claim.</li>
 <li><b>Get your code</b>Once approved, it shows under My claims on this page. If it doesn't work, report it there.</li>
-<li><b>One a day</b>One claim per Darkness date, counted across both servers.</li>
+<li><b id="limit">One a day</b><span id="limitinfo">One claim per Darkness date, counted across both servers.</span></li>
 </ol></div></section>
 <footer><div class="in two">
 <section><h2>Want to give back?</h2><p>Steam keys and Humble Bundle games are welcome. DM Darthmoor to donate, and say whether you'd like a shoutout or to stay anonymous.</p><p>Rather give money? Please put it toward the Empire's server costs instead.</p></section>
@@ -166,23 +166,25 @@ $('stars').innerHTML=h;
 const say=m=>{$('msg').textContent=m;clearTimeout(timer);timer=setTimeout(()=>$('msg').textContent='',6000)};
 const notice=m=>{$('notice').textContent=m||'';$('notice').hidden=!m};
 const fromHash=()=>{const h=location.hash.slice(1);return h=='all-days'?'all':/^day-\d+$/.test(h)?+h.slice(4):null};
-const list=()=>['all',...S.days.map(d=>d.day),...(S.next&&!S.days.some(d=>d.day==S.next.day)?[S.next.day]:[])];
+const later=()=>(S.upcoming||(S.next?[S.next]:[])).filter(u=>!S.days.some(d=>d.day==u.day));
+const list=()=>['all',...S.days.map(d=>d.day),...later().map(u=>u.day)];
 const day=()=>list().includes(picked)?picked:S.today||'all';
-const when=()=>new Date(S.next.at).toLocaleString([],{weekday:'long',hour:'numeric',minute:'2-digit'});
+const when=at=>new Date(at).toLocaleString([],{weekday:'long',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
 const plural=n=>n+(n==1?' game':' games');
 
 const draw=()=>{
   if(!S)return;
-  const D=day(),soon=!!S.next&&D==S.next.day&&!S.days.some(d=>d.day==D),info=S.days.find(d=>d.day==D);
+  const D=day(),soon=later().find(u=>u.day==D),info=S.days.find(d=>d.day==D);
   $('dayname').textContent=S.today?`Day ${S.today} of Sithmas`:'Starting soon';$('verse').textContent=S.verse;
+  const L=S.limit||1;$('limit').textContent=L==1?'One a day':`${L} claims today`;$('limitinfo').textContent=L==1?'One claim per Darkness date, counted across both servers.':`Bonus day! You can claim up to ${L} games today, counted across both servers.`;
   $('next').hidden=!S.next;
-  if(S.next){$('nextday').textContent=`Day ${S.next.day} drops in`;$('nextinfo').textContent=`${plural(S.next.count)} on ${when()}, your time. Unclaimed games stay up.`;
-    $('soonday').textContent=`Day ${S.next.day} is still wrapped`;$('sooninfo').textContent=`${plural(S.next.count)} will drop here on ${when()}, your time. The titles stay secret until then.`}
-  $('tabs').innerHTML=list().map(d=>{const n=S.games.filter(g=>(d=='all'||g.day==d)&&g.status=='Available').length,up=S.next&&d==S.next.day&&!S.days.some(x=>x.day==d);
-    return `<button role="tab" id="tab-${d}" data-d="${d}" aria-controls="panel" aria-selected="${d==D}" tabindex="${d==D?0:-1}">${d=='all'?'All days':'Day '+d}<small>${up?'Coming up':n?n+' left':'None left'}</small></button>`}).join('');
+  if(S.next){$('nextday').textContent=`Day ${S.next.day} drops in`;$('nextinfo').textContent=`${plural(S.next.count)} on ${when(S.next.at)}, your time. Unclaimed games stay up.`}
+  if(soon){$('soonday').textContent=`Day ${D} is still wrapped`;$('sooninfo').textContent=`${plural(soon.count)} will drop here on ${when(soon.at)}, your time. The titles stay secret until then.`}
+  $('tabs').innerHTML=list().map(d=>{const n=S.games.filter(g=>(d=='all'||g.day==d)&&g.status=='Available').length,up=later().find(u=>u.day==d);
+    return `<button role="tab" id="tab-${d}" data-d="${d}" aria-controls="panel" aria-selected="${d==D}" tabindex="${d==D?0:-1}">${d=='all'?'All days':'Day '+d}<small>${up?new Date(up.at).toLocaleDateString([],{weekday:'short',month:'short',day:'numeric'}):n?n+' left':'None left'}</small></button>`}).join('');
   const b=$('tab-'+D);$('panel').setAttribute('aria-labelledby',b.id);
   $('tabs').scrollLeft=b.offsetLeft-$('tabs').offsetLeft-($('tabs').clientWidth-b.offsetWidth)/2;
-  $('line').textContent=D=='all'?'Every game so far':soon?'Next drop':(info?.line||'Day '+D)+(D==S.today?', new today':'');
+  $('line').textContent=D=='all'?'Every game so far':soon?(D==S.next.day?'Next drop':'Coming up'):(info?.line||'Day '+D)+(D==S.today?', new today':'');
   $('soon').hidden=!soon;
   const q=$('q').value.trim().toLowerCase(),s=$('show').value,r=$('region').value;
   const hit=S.games.map((g,i)=>({...g,i})).filter(g=>(g.title+' '+g.genre).toLowerCase().includes(q)&&(s=='all'||(s=='open')==(g.status=='Available'))&&!(r&&g.region)&&(D=='all'||g.day==D))
@@ -190,7 +192,7 @@ const draw=()=>{
   $('list').innerHTML=hit.map(g=>{const free=g.status=='Available',t=esc(g.title);
     const act=free?`<button data-g="${esc(g.id)}" aria-label="Claim ${t}"${S.open?'':' disabled'}>${S.open?'Claim':'Paused'}</button>`:`<b>${g.status=='Pending'?'Pending verification':g.status=='Claimed'?'Claimed by '+esc(g.winner):'Unavailable'}</b>`;
     return `<li class="${g.status=='Pending'?'hold':free?'':'gone'}" style="--c:${cols[g.i%5]}"><div class="cap">${D=='all'?`<span class="new">${g.day==S.today?'New today':'Day '+g.day}</span>`:''}${t}</div><div class="info"><span>${esc(g.genre)}</span><span class="${g.region&&free?'lock':''}">${esc(g.region||'No known region lock')}</span><div class="act">${act}<a href="https://store.steampowered.com/search/?term=${encodeURIComponent(g.title)}" target="_blank" rel="noopener" aria-label="${t} on Steam">View on Steam</a></div></div></li>`}).join('');
-  $('none').hidden=soon||!!hit.length;$('none').textContent=S.games.length?'No games match. Try a different search or show all games.':'The games are still being wrapped. Check back soon!';
+  $('none').hidden=!!soon||!!hit.length;$('none').textContent=S.games.length?'No games match. Try a different search or show all games.':'The games are still being wrapped. Check back soon!';
   $('count').textContent=`${S.games.filter(g=>g.status=='Available').length} of ${S.games.length} still available`;
 };
 const me=()=>{
