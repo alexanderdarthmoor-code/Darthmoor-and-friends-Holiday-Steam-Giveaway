@@ -20,37 +20,32 @@ h2{font-size:36px}p{margin:0}
 </head>
 <body>
 <style>
-header{position:relative;background:var(--night);color:#f3f7f3;overflow:hidden;padding-block:clamp(32px,5vw,60px) clamp(190px,25vw,290px)}
-header>svg{position:absolute;inset:0;width:100%;height:100%}
+header{position:relative;background:linear-gradient(#0c3337,#2c7a70);color:#f3f7f3;overflow:hidden;padding-block:clamp(32px,5vw,60px) 21vw}
+header>svg{position:absolute}.sky{top:0;right:0;width:min(41.7%,740px)}.land{left:0;bottom:-1px;width:100%}.slim{display:none}
 header .in{position:relative}
 h1{font-size:clamp(38px,6vw,52px);max-width:13em}
 .day{font-size:20px;font-weight:700;margin-top:12px}
 .who{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:18px}.who span{font-weight:700}#logout{background:none;border:1.5px solid #7fa89d}[hidden]{display:none!important}
 .verse{max-width:36em;margin-top:8px;font-size:17px}
-@media(max-width:700px){header{padding-bottom:310px}#stars{display:none}.bar select{flex:1 1 150px}}
+@media(max-width:1100px){header{padding-bottom:30vw}}
+@media(max-width:700px){header{padding-bottom:75vw}.sky,.wide{display:none}.slim{display:block}.bar select{flex:1 1 150px}}
 </style>
 <header>
-<svg viewBox="0 0 1200 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-<defs>
-<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0c3337"/><stop offset="1" stop-color="#2c7a70"/></linearGradient>
+<svg width="0" height="0" aria-hidden="true"><defs>
 <linearGradient id="sn" x2="0" y2="1"><stop stop-color="#f7fbf7"/><stop offset="1" stop-color="#cfe2da"/></linearGradient>
 <g id="tree"><path d="M-7 0h14v26h-14z" fill="#4a2f28"/><path d="M0-170 38-100H22L58-48H36L74 4H-74L-36-48H-58L-22-100H-38Z" fill="#14514a"/><path d="M0-170 38-100H22L58-48H36L74 4H10Z" fill="#0d3f3b"/><path d="M0-170-38-100q18-10 30-2Q-2-140 0-170ZM-22-100-58-48q24-10 40 0ZM-36-48-74 4q30-14 52-2Z" fill="#eaf4ee"/></g>
-</defs>
-<path fill="url(#sky)" d="M0 0h1200v640H0z"/>
-<g fill="#dcebe2" id="stars"></g>
-<circle cx="1010" cy="120" r="62" fill="#f5e6d2"/><path d="M1010 58a62 62 0 0 1 0 124 78 78 0 0 0 0-124Z" fill="#dcc3a9"/>
-<circle cx="1105" cy="205" r="24" fill="#e5a18d"/><path d="M1105 181a24 24 0 0 1 0 48 32 32 0 0 0 0-48Z" fill="#c67c6b"/>
-<path d="M0 470Q170 380 360 450T760 420T1200 440V640H0Z" fill="#5d9f92"/>
-<path d="M0 520Q240 430 520 500T1200 470V640H0Z" fill="#9cc7ba"/>
-<g><use href="#tree" transform="translate(90 540) scale(.75)"/><use href="#tree" transform="translate(205 530) scale(.5)"/><use href="#tree" transform="translate(1110 535) scale(.95)"/><use href="#tree" transform="translate(985 520) scale(.6)"/><use href="#tree" transform="translate(400 515) scale(.42)"/></g>
-<path d="M0 575Q300 515 620 555T1200 540V640H0Z" fill="url(#sn)"/>
-<g transform="translate(790 558)"><use href="#tree" transform="scale(1.35)"/><g fill="#e2433f"><circle cx="-42" cy="-28" r="7"/><circle cx="30" cy="-20" r="7"/><circle cx="-18" cy="-92" r="7"/><circle cx="20" cy="-128" r="6"/></g><g fill="#f4cf8b"><circle cx="0" cy="-58" r="7"/><circle cx="54" cy="-52" r="6"/><circle cx="4" cy="-165" r="6"/><circle cx="-64" cy="-6" r="6"/></g>
+<g id="big"><use href="#tree" transform="scale(1.35)"/><g fill="#e2433f"><circle cx="-42" cy="-28" r="7"/><circle cx="30" cy="-20" r="7"/><circle cx="-18" cy="-92" r="7"/><circle cx="20" cy="-128" r="6"/></g><g fill="#f4cf8b"><circle cx="0" cy="-58" r="7"/><circle cx="54" cy="-52" r="6"/><circle cx="4" cy="-165" r="6"/><circle cx="-64" cy="-6" r="6"/></g>
 <path d="M0-252 6-236 23-236 9-226 14-210 0-220-14-210-9-226-23-236-6-236Z" fill="#f4cf8b"/></g>
-<g transform="translate(655 540)"><path d="M0 0h62v50H0z" fill="#c9242b"/><path d="M42 0h20v50H42z" fill="#a0191f"/><path d="M25 0h11v50H25z" fill="#f3f7f3"/><path d="M-4-10h70V4H-4z" fill="#df3a3c"/><path d="M30-10q-26-26-26-8 4 10 26 8Zm0 0q26-26 26-8-4 10-26 8Z" fill="#f3f7f3"/></g>
-<g transform="translate(868 536)"><path d="M0 0h88v58H0z" fill="#f4cf8b"/><path d="M62 0h26v58H62z" fill="#d9ab5d"/><path d="M0 22h88v11H0z" fill="#c9242b"/><path d="M36 0h12v58H36z" fill="#c9242b"/></g>
-<g transform="translate(922 566)"><path d="M0 0h54v36H0z" fill="#1d6a62"/><path d="M38 0h16v36H38z" fill="#134e48"/><path d="M22 0h9v36h-9z" fill="#f4cf8b"/><path d="M26 0q-20-20-20-6 4 8 20 6Zm0 0q20-20 20-6-4 8-20 6Z" fill="#f4cf8b"/></g>
-<path d="M0 612Q340 578 700 604T1200 590V640H0Z" fill="#f7fbf7"/>
-</svg>
+<g id="gift1"><path d="M0 0h62v50H0z" fill="#c9242b"/><path d="M42 0h20v50H42z" fill="#a0191f"/><path d="M25 0h11v50H25z" fill="#f3f7f3"/><path d="M-4-10h70V4H-4z" fill="#df3a3c"/><path d="M30-10q-26-26-26-8 4 10 26 8Zm0 0q26-26 26-8-4 10-26 8Z" fill="#f3f7f3"/></g>
+<g id="gift2"><path d="M0 0h88v58H0z" fill="#f4cf8b"/><path d="M62 0h26v58H62z" fill="#d9ab5d"/><path d="M0 22h88v11H0z" fill="#c9242b"/><path d="M36 0h12v58H36z" fill="#c9242b"/></g>
+<g id="gift3"><path d="M0 0h54v36H0z" fill="#1d6a62"/><path d="M38 0h16v36H38z" fill="#134e48"/><path d="M22 0h9v36h-9z" fill="#f4cf8b"/><path d="M26 0q-20-20-20-6 4 8 20 6Zm0 0q20-20 20-6-4 8-20 6Z" fill="#f4cf8b"/></g>
+<g id="m1"><circle r="62" fill="#f5e6d2"/><path d="M0-62a62 62 0 0 1 0 124 78 78 0 0 0 0-124Z" fill="#dcc3a9"/></g><g id="m2"><circle r="24" fill="#e5a18d"/><path d="M0-24a24 24 0 0 1 0 48 32 32 0 0 0 0-48Z" fill="#c67c6b"/></g>
+<g id="hills"><path d="M0 470Q170 380 360 450T760 420T1200 440V640H0Z" fill="#5d9f92"/><path d="M0 520Q240 430 520 500T1200 470V640H0Z" fill="#9cc7ba"/></g>
+<path id="snow" d="M0 575Q300 515 620 555T1200 540V640H0Z" fill="url(#sn)"/><path id="front" d="M0 612Q340 578 700 604T1200 590V640H0Z" fill="#f7fbf7"/>
+</defs></svg>
+<svg class="sky" viewBox="700 40 500 340" aria-hidden="true"><g fill="#dcebe2" id="stars"></g><use href="#m1" transform="translate(1000 120)"/><use href="#m2" transform="translate(1122 150)"/></svg>
+<svg class="land wide" viewBox="0 296 1200 344" aria-hidden="true"><use href="#hills"/><use href="#tree" transform="translate(90 540) scale(0.75)"/><use href="#tree" transform="translate(205 530) scale(0.5)"/><use href="#tree" transform="translate(1110 535) scale(0.95)"/><use href="#tree" transform="translate(985 520) scale(0.6)"/><use href="#tree" transform="translate(400 515) scale(0.42)"/><use href="#snow"/><use href="#big" transform="translate(790 558)"/><use href="#gift1" transform="translate(655 540)"/><use href="#gift2" transform="translate(868 536)"/><use href="#gift3" transform="translate(922 566)"/><use href="#front"/></svg>
+<svg class="land slim" viewBox="0 200 600 440" aria-hidden="true"><use href="#m1" transform="translate(480 275) scale(0.8)"/><use href="#m2" transform="translate(566 322)"/><use href="#hills" transform="scale(.5 1)"/><use href="#tree" transform="translate(70 540) scale(0.75)"/><use href="#tree" transform="translate(170 525) scale(0.5)"/><use href="#tree" transform="translate(540 535) scale(0.8)"/><use href="#snow" transform="scale(.5 1)"/><use href="#big" transform="translate(330 568)"/><use href="#gift1" transform="translate(192 548)"/><use href="#gift2" transform="translate(408 546)"/><use href="#gift3" transform="translate(462 576)"/><use href="#front" transform="scale(.5 1)"/></svg>
 <div class="in">
 <h1>Darthmoor and Friends Holiday Steam Giveaway</h1>
 <p class="day" id="dayname">Day 7 of Sithmas</p>
